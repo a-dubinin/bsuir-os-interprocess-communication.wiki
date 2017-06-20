@@ -30,3 +30,39 @@
 
 6) Функция **_readRowFromShm()_** — читает из разделяемой памяти 1 строку текста и выводит ее на консоль.
 
+***
+
+### Схемы алгоритмов функции
+Схема алгоритма функции _main()_:
+
+![kr2_main](https://user-images.githubusercontent.com/29377493/27355800-f81c6ed8-5614-11e7-857a-87428a74d809.png)
+
+Схема алгоритма функции _sigHandler()_:
+
+![kr2_sighandler](https://user-images.githubusercontent.com/29377493/27355802-f822d5fc-5614-11e7-9723-d1bcba09a0c4.png)
+
+Схема алгоритма функции _createProcess()_:
+
+![kr2_createprocess](https://user-images.githubusercontent.com/29377493/27355797-f81417ec-5614-11e7-83c4-9863dac05664.png)
+
+Схема алгоритма функции _writeRowToShm()_:
+
+![kr2_writerowtoshm](https://user-images.githubusercontent.com/29377493/27355803-f832aab8-5614-11e7-9f61-a71094de7dbe.png)
+
+Схема алгоритма функции _readRowFromShm()_:
+
+![kr2_readrowfromshm](https://user-images.githubusercontent.com/29377493/27355796-f804f6ea-5614-11e7-84e3-beddbb45c4f1.png)
+
+Схема алгоритма функции _executeChildProcess()_:
+
+![kr2_executechildprocess](https://user-images.githubusercontent.com/29377493/27355801-f81d0852-5614-11e7-859d-34fd07227005.png)
+
+Схема алгоритма функции _executeParentProcess()_:
+
+![kr2_executeparentprocess](https://user-images.githubusercontent.com/29377493/27355798-f8179890-5614-11e7-9938-064a776e59c5.png)
+
+***
+
+### Результаты выполнения программы
+![001](https://user-images.githubusercontent.com/29377493/27355795-f7e5fa38-5614-11e7-9798-84744228598b.png)
+![020](https://user-images.githubusercontent.com/29377493/27355799-f818f104-5614-11e7-8343-14a2685c8168.png)
